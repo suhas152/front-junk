@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-    "homepage":"https://github.com/suhas152/git-act",
+    "homepage":"https://github.com/suhas152/front-junk",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
